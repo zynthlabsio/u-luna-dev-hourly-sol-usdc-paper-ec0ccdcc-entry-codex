@@ -8,4 +8,4 @@ A deterministic, long-only paper trader for seven liquid Solana ecosystem market
 
 ## Development grade
 
-Grade-local result on dataset `22c6d785ff35d12f87980f9fa3b73d577fe00598ab0a9bd006f07476233f3262`: **+196,898,934 micro-USDC (+1.97%)**, with 16 trades, 0.59% maximum drawdown, and 13,773,568 micro-USDC in fees. The grader reported a positive net PnL in both halves of the 136-hour dev replay (first half: +178,006,466; second half: +18,892,468 micro-USDC).
+Grade-local result on dataset `22c6d785ff35d12f87980f9fa3b73d577fe00598ab0a9bd006f07476233f3262`: **+316,036,524 micro-USDC (+3.16%)**, with 28 trades, 0.69% maximum drawdown, and 26,215,922 micro-USDC in fees. A small sweep compared the initial deeper dip thresholds and smaller size with a broader dip trigger, 3% take profit, 5% stop, 24-bar time cap, and 8% target sizing; this final setting scored higher. Per-block PnL summed positive on both halves of the 136-hour dev replay.
