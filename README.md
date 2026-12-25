@@ -8,4 +8,4 @@ A deterministic, long-only paper trader for seven liquid Solana ecosystem market
 
 ## Development grade
 
-Grade-local result: pending measurement.
+Grade-local result on dataset `22c6d785ff35d12f87980f9fa3b73d577fe00598ab0a9bd006f07476233f3262`: **+196,898,934 micro-USDC (+1.97%)**, with 16 trades, 0.59% maximum drawdown, and 13,773,568 micro-USDC in fees. The grader reported a positive net PnL in both halves of the 136-hour dev replay (first half: +178,006,466; second half: +18,892,468 micro-USDC).
