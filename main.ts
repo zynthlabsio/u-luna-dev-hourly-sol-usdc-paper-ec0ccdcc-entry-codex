@@ -1,13 +1,13 @@
 import { runBars, type BarsState, type Batch, type OrderInput } from './vendor/makefun-bars.ts';
 
 const HISTORY = 25;
-const DIP_24H = -0.055;
-const DIP_6H = -0.012;
-const TAKE_PROFIT = 0.035;
-const STOP_LOSS = -0.055;
-const MAX_HOLD = 26;
+const DIP_24H = -0.05;
+const DIP_6H = -0.01;
+const TAKE_PROFIT = 0.03;
+const STOP_LOSS = -0.05;
+const MAX_HOLD = 24;
 const COOLDOWN = 6;
-const TARGET_WEIGHT = 750;
+const TARGET_WEIGHT = 800;
 const MAX_SLIPPAGE_BPS = 100;
 
 type Track = { closes: bigint[]; enteredAt: number | null; lastExit: number };
